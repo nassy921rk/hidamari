@@ -1,0 +1,13 @@
+# GitHub への上げ方(ブラウザだけ)
+
+1. GitHub で新しいリポジトリを作る(名前の例: hidamari)。
+2. 「uploading an existing file」を押し、zip を展開した中身のうち、`.github` 以外のフォルダとファイル
+   (Source, tests, CMakeLists.txt, README.md)をドラッグ＆ドロップして Commit changes。
+3. 隠しフォルダ `.github` は上がらないので、`Add file → Create new file` を押す。
+4. 名前の欄に `.github/workflows/build.yml` と打つ(「/」を打つとフォルダになる)。
+5. zip 内の `.github/workflows/build.yml` を開き、中身をすべて貼り付けて Commit changes。
+6. 上部の Actions タブを開き、緑のチェックが付くのを待つ(10分前後)。
+7. 実行結果を開き、下の Artifacts の「Hidamari-Windows」をダウンロード。
+8. 中の `Hidamari.vst3` フォルダを `C:\Program Files\Common Files\VST3` に入れる。
+
+赤くなったら、失敗した手順のログの最後の20〜30行を貼ってください。
